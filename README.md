@@ -44,7 +44,7 @@ Press **Connect** on Desk Cat, then **Allow** in your browser. You need a free [
 <td width="50%"><img src="pictures/open.webp" alt="The bar opened, with the timer, the song and its buttons"></td>
 </tr>
 <tr>
-<td><b>Small until you need it.</b> Point at it and it opens. Pin it if you want it to stay open.</td>
+<td><b>Small until you need it.</b> Point at it and it opens. Press the pin to keep it open. The pin is orange when it's on.</td>
 <td><b>One timer with the site.</b> Start in one and pause in the other.</td>
 </tr>
 <tr>
@@ -58,15 +58,18 @@ Press **Connect** on Desk Cat, then **Allow** in your browser. You need a free [
 </table>
 
 - **Spring, summer, rain, autumn or winter,** or a wave that moves with your music.
+- **How long you've focused today,** at the top left when it's open. It counts time you typed in on the site too.
 - **Your song and its buttons,** from a music app or a browser tab.
+- **A sound** when a round or break ends, or a hit lands. You can turn sounds off in its menu.
 - **Hits from friends.** When a friend bonks, scratches or throws a slipper at you, the cat takes it. It never interrupts a study round.
 - **Out of the way in full screen.** It only peeks out when a round or break ends, or a hit lands.
-- **It updates itself.** When there's a new version, press **Update**. Ubuntu asks for your password.
+- **It updates itself.** When there's a new version, an **Update** button shows up. Press it, and it opens again by itself. Ubuntu asks for your password first.
 
-The small cat near your computer's clock has a menu to hide or show the bar, open it when you log in, or quit.
+The small cat near your computer's clock has a menu to hide or show the bar, turn sounds off, open it when you log in, or quit.
 
 ## If something's wrong
 
+- **Update goes back to "Update" on Ubuntu:** quit Desk Cat from the small cat's menu, open Bonk Club from your apps, then press **Update** again. From 1.5.6 on, this is fixed.
 - **The song doesn't show up:** update your music app, or play it in your browser.
 - **It's gone:** choose **Show Desk Cat** in the small cat's menu, or open Bonk Club again from your apps.
 - **Anything else:** write to [bongcat97@gmail.com](mailto:bongcat97@gmail.com) and say which computer you have.
