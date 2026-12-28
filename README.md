@@ -44,7 +44,7 @@ Press **Connect** on Desk Cat, then **Allow** in your browser. You need a free [
 <td width="50%"><img src="pictures/open.webp" alt="The bar opened, with the timer, the song and its buttons"></td>
 </tr>
 <tr>
-<td><b>Small until you need it.</b> Point at it and it opens. Press the pin to keep it open. The pin is orange when it's on.</td>
+<td><b>Small until you need it.</b> Rest your mouse on it and it opens. Just passing over it does nothing. Press the pin to keep it open. The pin is orange when it's on.</td>
 <td><b>One timer with the site.</b> Start in one and pause in the other.</td>
 </tr>
 <tr>
@@ -69,6 +69,7 @@ The small cat near your computer's clock has a menu to hide or show the bar, tur
 
 ## If something's wrong
 
+- **Browser tabs under it won't click:** press **Update**. Before 1.5.7, it could open over them as your mouse went past.
 - **Update goes back to "Update" on Ubuntu:** quit Desk Cat from the small cat's menu, open Bonk Club from your apps, then press **Update** again. From 1.5.6 on, this is fixed.
 - **The song doesn't show up:** update your music app, or play it in your browser.
 - **It's gone:** choose **Show Desk Cat** in the small cat's menu, or open Bonk Club again from your apps.
